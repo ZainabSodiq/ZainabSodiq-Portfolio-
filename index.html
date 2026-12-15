@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zainab Sodiq | Technical Writer & Communication Specialist</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #000080;
+      --accent-hover: #2A4C6E;
+      --teal: #0F766E;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    /* Header */
+    header {
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 1.25rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.25rem 0.6rem;
+      border: 1px solid var(--text);
+      background: var(--bg);
+    }
+
+    /* Views */
+    .view {
+      display: none;
+    }
+
+    .view.active {
+      display: block;
+    }
+
+    /* Section Title */
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* Project Grid */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      border: 1.5px solid var(--text);
+      padding: 1.5rem;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 4px 4px 0px var(--text);
+    }
+
+    .card-meta {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.75rem;
+      color: var(--teal);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    /* Buttons */
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.55rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid var(--text);
+      background: var(--bg);
+      color: var(--text);
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    /* Project Detail Page */
+    .back-bar {
+      margin-bottom: 1.5rem;
+    }
+
+    .project-header {
+      background: var(--surface);
+      border: 1.5px solid var(--text);
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .project-header h2 {
+      font-size: 1.65rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-header p {
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .doc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .doc-item {
+      border: 1.5px solid var(--border);
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: var(--bg);
+    }
+
+    .doc-item:hover {
+      border-color: var(--text);
+    }
+
+    .doc-info h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+
+    .doc-info span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Document Viewer Page */
+    .viewer-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 1rem;
+      background: var(--surface);
+      border: 1.5px solid var(--text);
+      border-bottom: none;
+    }
+
+    .viewer-title {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .viewer-frame-wrap {
+      width: 100%;
+      height: 78vh;
+      min-height: 500px;
+      border: 1.5px solid var(--text);
+      background: #f1f5f9;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .external-notice {
+      padding: 3rem 1.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      gap: 1rem;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">Technical Writing & Communication Portfolio</div>
+      <h1>Zainab Sodiq</h1>
+      <p class="subtitle">I turn complex technical systems, product workflows, and research into clear, structured documentation and strategic reports.</p>
+      <div class="tags">
+        <span class="tag">SOFTWARE DOCS</span>
+        <span class="tag">API & DATABASE</span>
+        <span class="tag">USER GUIDES</span>
+        <span class="tag">UX & PRODUCT</span>
+      </div>
+    </header>
+
+    <!-- VIEW 1: HOME / PORTFOLIO OVERVIEW -->
+    <main id="home-view" class="view active">
+      <h2 class="section-title">Selected Projects</h2>
+      <div id="project-grid" class="project-grid"></div>
+    </main>
+
+    <!-- VIEW 2: PROJECT DESCRIPTION & DELIVERABLES -->
+    <section id="project-view" class="view">
+      <div class="back-bar">
+        <button class="btn" onclick="showHome()">← Back to All Projects</button>
+      </div>
+      <div id="project-detail-content"></div>
+    </section>
+
+    <!-- VIEW 3: ON-SITE DOCUMENT VIEWER -->
+    <section id="viewer-view" class="view">
+      <div class="viewer-toolbar">
+        <button id="back-to-project-btn" class="btn">← Go Back to Project</button>
+        <div id="viewer-doc-title" class="viewer-title">Document Title</div>
+        <div class="btn-group">
+          <a id="viewer-download-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener">Download PDF</a>
+          <a id="viewer-external-btn" class="btn" href="#" target="_blank" rel="noopener">Open in New Tab</a>
+        </div>
+      </div>
+      <div id="viewer-container" class="viewer-frame-wrap"></div>
+    </section>
+
+    <footer>
+      <span>© 2026 Zainab Sodiq</span>
+      <span>Technical Documentation & Communication Strategy</span>
+    </footer>
+  </div>
+
+  <script>
+    const portfolioData = [
+      {
+        id: "workspot",
+        category: "Software Documentation Suite • 8 Deliverables",
+        title: "WorkSpot Platform Documentation",
+        shortDesc: "End-to-end product, system, and user documentation suite for a workspace discovery platform connecting remote workers and students.",
+        fullDesc: "As Technical Writing Track Lead, I architected and authored the complete documentation suite for WorkSpot—covering product requirements, database schema architecture, editorial standards, end-user onboarding, administrator workflows, and compliance policies.",
+        role: "Technical Writing Track Lead",
+        tools: "Google Docs, GitHub, Jira, Markdown",
+        documents: [
+          {
+            id: "ws-index",
+            title: "Documentation Index",
+            desc: "Master navigation map and structural overview of the WorkSpot documentation ecosystem.",
+            type: "gdoc",
+            driveId: "1auw6MYfBBGfGvU2wxPFn1WDPcjwWWf9eynJpIMN3ovc"
+          },
+          {
+            id: "ws-style",
+            title: "Style Guide",
+            desc: "Editorial standards, voice and tone guidelines, formatting rules, and terminology conventions.",
+            type: "gdoc",
+            driveId: "1laXmOfDcn13K2Pj5iJNHCnINvcmw2OML"
+          },
+          {
+            id: "ws-prd",
+            title: "Product Requirement Document (PRD)",
+            desc: "Functional specifications, user stories, core features, and acceptance criteria.",
+            type: "gdoc",
+            driveId: "1TYf-CiS-QfJVEpxu9q_Ya9tzk3KvVEsLwhLpK9or5Ds"
+          },
+          {
+            id: "ws-db",
+            title: "Database Structure",
+            desc: "Entity relationships, table schemas, field definitions, and data integrity constraints.",
+            type: "gdoc",
+            driveId: "1C13YT7tqW7zDmNAXl9i6X7uKCeF7UcEO"
+          },
+          {
+            id: "ws-worker",
+            title: "Worker Guide",
+            desc: "Step-by-step user manual for remote workers discovering, booking, and reviewing workspaces.",
+            type: "gdoc",
+            driveId: "1o_O8Gg-6zz6CAaFQeENAHuocdQiUV0cv"
+          },
+          {
+            id: "ws-admin",
+            title: "Admin Guide",
+            desc: "Operational manual for platform administrators managing listings, users, and moderation.",
+            type: "gdoc",
+            driveId: "1lKCQcjCldZb_4jePO8x64PIHwMCUISUt830uFUF8Pxw"
+          },
+          {
+            id: "ws-faq",
+            title: "Frequently Asked Questions (FAQ)",
+            desc: "Structured troubleshooting and self-service answers for common user inquiries.",
+            type: "gdoc",
+            driveId: "1EwT2Fo8k2Fe0bwvM2BxIXHSwPfvthgC3Ek53jVDdLHY"
+          },
+          {
+            id: "ws-privacy",
+            title: "Privacy & Policy",
+            desc: "Data handling practices, user privacy protections, and platform terms of service.",
+            type: "gdoc",
+            driveId: "1tURAA_hgyr6VHif7ZLbYdlrpVSboQbGPBoB4ZLZyTLo"
+          }
+        ]
+      },
+      {
+        id: "opay",
+        category: "UX & Product Strategy • Case Study",
+        title: "OPay Recommendation Report",
+        shortDesc: "Usability evaluation and actionable product communication recommendations for mobile fintech workflows.",
+        fullDesc: "An analytical product and UX communication audit identifying friction points in user onboarding and transaction flows, paired with structured interface copy and workflow recommendations.",
+        role: "Technical & UX Writer",
+        tools: "Product Analysis, UX Writing",
+        documents: [
+          {
+            id: "opay-report",
+            title: "OPay Recommendation Report",
+            desc: "Complete findings, heuristic evaluation, and prioritized product recommendations.",
+            type: "gdoc",
+            driveId: "1RuLpxYDB17CdezU1Sa2hBKrrd8BQUzr4gnWrfhnNcBo"
+          }
+        ]
+      },
+      {
+        id: "duolingo",
+        category: "Product & Communication Analysis • Report",
+        title: "Duolingo Company Report",
+        shortDesc: "Comprehensive breakdown of Duolingo's product strategy, gamification mechanics, and user communication model.",
+        fullDesc: "A deep-dive company and product communication report examining how Duolingo leverages microcopy, behavioral loops, and localized content design to sustain daily learner retention.",
+        role: "Researcher & Technical Writer",
+        tools: "Product Strategy, Content Analysis",
+        documents: [
+          {
+            id: "duolingo-report",
+            title: "Duolingo Company Report",
+            desc: "Full analytical report covering company overview, product mechanics, and communication strategy.",
+            type: "gdoc",
+            driveId: "128vrixaJD20_gtQCOV_fRBeswyBzGArR"
+          }
+        ]
+      },
+      {
+        id: "ai-education",
+        category: "Research & Presentation • 2 Deliverables",
+        title: "AI in Education Research & Deck",
+        shortDesc: "Investigative research report and executive presentation examining artificial intelligence adoption in modern learning.",
+        fullDesc: "A dual-format research project exploring cognitive scaffolding, ethical considerations, and practical frameworks for integrating AI tools into academic environments—delivered as both a written report and a visual presentation deck.",
+        role: "Lead Researcher & Presenter",
+        tools: "Google Docs, PowerPoint",
+        documents: [
+          {
+            id: "ai-edu-report",
+            title: "Research Report on AI in Education",
+            desc: "Detailed research paper analyzing pedagogical impacts, ethics, and adoption frameworks.",
+            type: "gdoc",
+            driveId: "1q4Lv9da-5lz3gs1UhdjXjKKIRUz5GPDesMJSwtojZBw"
+          },
+          {
+            id: "ai-edu-slides",
+            title: "AI in Education Presentation Slides",
+            desc: "Visual slide deck summarizing key research insights and strategic takeaways.",
+            type: "external",
+            url: "https://1drv.ms/p/c/74faee9fa804a7c5/IQC5Sno_dN43SZhjdGytzQofAQgXvlp_pV9nplNTRyDUiiM"
+          }
+        ]
+      }
+    ];
+
+    let currentProjectId = null;
+
+    function switchView(viewId) {
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      document.getElementById(viewId).classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderHome() {
+      const grid = document.getElementById("project-grid");
+      grid.innerHTML = portfolioData.map(project => `
+        <article class="card">
+          <div>
+            <div class="card-meta">${project.category}</div>
+            <h3>${project.title}</h3>
+            <p>${project.shortDesc}</p>
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-primary" onclick="openProject('${project.id}')">View Project</button>
+            <button class="btn" onclick="openDocument('${project.id}', '${project.documents[0].id}')">View Document</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function showHome() {
+      currentProjectId = null;
+      switchView("home-view");
+    }
+
+    function openProject(projectId) {
+      const project = portfolioData.find(p => p.id === projectId);
+      if (!project) return;
+      currentProjectId = projectId;
+
+      const container = document.getElementById("project-detail-content");
+      container.innerHTML = `
+        <div class="project-header">
+          <div class="card-meta">${project.category}</div>
+          <h2>${project.title}</h2>
+          <p>${project.fullDesc}</p>
+          <div class="tags">
+            <span class="tag">ROLE: ${project.role}</span>
+            <span class="tag">TOOLS: ${project.tools}</span>
+          </div>
+        </div>
+
+        <h3 class="section-title">Project Documents (${project.documents.length})</h3>
+        <div class="doc-list">
+          ${project.documents.map(doc => {
+            const downloadUrl = doc.type === "gdoc"
+              ? `https://docs.google.com/document/d/${doc.driveId}/export?format=pdf`
+              : doc.url;
+            const downloadLabel = doc.type === "gdoc" ? "Download PDF" : "Open Slides";
+
+            return `
+              <div class="doc-item">
+                <div class="doc-info">
+                  <h4>${doc.title}</h4>
+                  <span>${doc.desc}</span>
+                </div>
+                <div class="btn-group">
+                  <button class="btn btn-primary" onclick="openDocument('${project.id}', '${doc.id}')">View Document</button>
+                  <a class="btn" href="${downloadUrl}" target="_blank" rel="noopener">${downloadLabel}</a>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+
+      switchView("project-view");
+    }
+
+    function openDocument(projectId, docId) {
+      const project = portfolioData.find(p => p.id === projectId);
+      if (!project) return;
+      const doc = project.documents.find(d => d.id === docId);
+      if (!doc) return;
+
+      currentProjectId = projectId;
+
+      document.getElementById("viewer-doc-title").textContent = doc.title;
+      document.getElementById("back-to-project-btn").onclick = () => openProject(project.id);
+
+      const downloadBtn = document.getElementById("viewer-download-btn");
+      const externalBtn = document.getElementById("viewer-external-btn");
+      const viewerContainer = document.getElementById("viewer-container");
+
+      if (doc.type === "gdoc") {
+        const previewUrl = `https://docs.google.com/document/d/${doc.driveId}/preview`;
+        const pdfUrl = `https://docs.google.com/document/d/${doc.driveId}/export?format=pdf`;
+        const viewUrl = `https://docs.google.com/document/d/${doc.driveId}/view`;
+
+        downloadBtn.style.display = "inline-flex";
+        downloadBtn.href = pdfUrl;
+        downloadBtn.textContent = "Download PDF";
+
+        externalBtn.href = viewUrl;
+        externalBtn.textContent = "Open in Google Docs";
+
+        viewerContainer.innerHTML = `<iframe src="${previewUrl}" title="${doc.title}" allow="autoplay"></iframe>`;
+      } else {
+        downloadBtn.style.display = "none";
+        externalBtn.href = doc.url;
+        externalBtn.textContent = "Open Presentation";
+
+        viewerContainer.innerHTML = `
+          <div class="external-notice">
+            <h3>${doc.title}</h3>
+            <p>This presentation is hosted on Microsoft OneDrive and opens in an interactive slide viewer.</p>
+            <a class="btn btn-primary" href="${doc.url}" target="_blank" rel="noopener">Launch Presentation Slides</a>
+          </div>
+        `;
+      }
+
+      switchView("viewer-view");
+    }
+
+    // Initialize
+    renderHome();
+  </script>
+</body>
+</html>
