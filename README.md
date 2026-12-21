@@ -17,4 +17,4 @@ Personal portfolio created to showcase my technical writing project and professi
    
 ## Connect with me
 LinkedIn: https://www.linkedin.com/in/zainab-sodiq-a618a5405/
-Email: zainabsodiqq@gmail.ocom
+Email: zainabsodiqq@gmail.com
