@@ -1,6 +1,6 @@
 # Zainab Sodiq- Technical writer portfolio. 
 Personal portfolio created to showcase my technical writing project and professional background. 
-[Live website] (https://zainab-sodiq.netlify.app/)
+[Live website](https://zainab-sodiq.netlify.app/)
 
 ## About this project 
 + This website is built to host all my projects, showcase it, and provide a contact lists to anyone who would want to get in touch. 
@@ -17,5 +17,5 @@ Personal portfolio created to showcase my technical writing project and professi
 8. **Correspondence:** ways to reach me.
    
 ## Connect with me
-[LinkedIn] (https://www.linkedin.com/in/zainab-sodiq-a618a5405/)
-[Email] (zainabsodiqq@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/zainab-sodiq-a618a5405/)
+[Email me](zainabsodiqq@gmail.com)
