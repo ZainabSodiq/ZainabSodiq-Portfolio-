@@ -2,7 +2,7 @@
 Personal portfolio created to showcase my technical writing project and professional background. 
 [Live website](https://zainab-sodiq.netlify.app/)
 
-Check how I deployed the webpage [here](/deploy-guide)
+Check how I deployed the webpage [here](/DEPLOYMENT.md)
 
 ## About this project 
 + This website is built to host all my projects, showcase it, and provide a contact lists to anyone who would want to get in touch. 

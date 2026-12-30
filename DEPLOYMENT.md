@@ -1,5 +1,5 @@
 
-# How To deploy a webpage on Netlify via GitHub
+# How To Deploy a Webpage on Netlify via GitHub
 
 ## Requirements
 + An internet browser, such as Chrome
@@ -8,22 +8,23 @@
 
 ## Steps:
 ### Set up your Netlify account
-1. Go to netlify.com and tap Sign up.
+1. Go to [netlify.com](http://netlify.com) and tap Sign up.
 2. Sign up with your email, or with GitHub if you already have it.
 3. Confirm your email.
 4. Answer any welcome questions and choose the free plan.
 
 ### Set up your GitHub account
-1. Go to [github.com] (http://github.com) and tap Sign up.
+1. Go to [github.com](http://github.com) and tap Sign up.
 2. Enter your email, a password and a username. Your username can show in your link, so pick something clean.
 3. Verify your email.
 
 ### Create a repository
 A repository is a folder that lives online and holds your site files.
 1. From your GitHub dashboard, tap the plus sign at the top right, it opens a menu. ![Plus sign](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/e580b01352810f9c64f3b494d850d6025017c76f/plussign.jpg)
+
 2. Tap New repository.
 3. Give it a name, such as my-portfolio.
-4. Choose Public.
+4. Choose your preferred visibility; Public or Private.
 5. Tap Create repository. ![Create New Repository](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/e580b01352810f9c64f3b494d850d6025017c76f/createrepo.jpg)
 
 ### Upload your files
