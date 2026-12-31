@@ -39,7 +39,8 @@ A repository is a folder that lives online and holds your site files.
 
 2. Tap  **uploading an existing file**.
 3. Tap **choose your files** and select `index.html`. 
-![github-upload-files.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/github-upload-files.jpg)  *Figure 4: Shows the home page for uploading files.*
+![github-upload-files.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/github-upload-files.jpg)  
+*Figure 4: Shows the home page for uploading files.*
 
 4. Scroll down and tap **Commit changes**.
 5. Check that `index.html` shows in the list.
@@ -56,7 +57,8 @@ A repository is a folder that lives online and holds your site files.
 
  Note: GitHub would ask for your password to grant Netlify access to your repository.
 4. Pick your **my-portfolio** repository. Netlify will set up your repository.
-![repo-setup-summary.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/repo-setup-summary.jpg)  *Figure 7: Shows setup summary for the selected repository.*
+![repo-setup-summary.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/repo-setup-summary.jpg)  
+*Figure 7: Shows setup summary for the selected repository.*
 
 ### Deploy your website
 1. From the repository page on Netlify, scroll up and tap **Start building** 
@@ -77,7 +79,8 @@ A repository is a folder that lives online and holds your site files.
 ### Change who can see the website
 1. Tap **Manage** at the top bar of the project page.
 2. Scroll up and tap **Project visibility** 
-![project-visibility.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/project-visibility.jpg)  *Figure 11: Shows the Project visibility screen showing Private status and Edit visibility.*
+![project-visibility.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/project-visibility.jpg)  
+*Figure 11: Shows the Project visibility screen showing Private status and Edit visibility.*
 
 3. Tap **Edit visibility**
 4. Select **Public**  
@@ -85,13 +88,15 @@ A repository is a folder that lives online and holds your site files.
 *Figure 12: Shows the visibility options screen with Public selected.*
 
 5. Tap **Save** 
+
 ![save-visibility.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/save-visibility.jpg)  
 *Figure 13: Shows the Applies to options and Save button.*
 
 ### Copy your website link
 1. Tap **Preview** at the top bar of the project page.
 2. Tap the copy icon at the left side of the preview page. 
-![preview-live-site.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/preview-live-site.jpg)  *Figure 14: Shows the Preview screen and copy-link icon for the live site.*		
+![preview-live-site.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/preview-live-site.jpg)  
+*Figure 14: Shows the Preview screen and copy-link icon for the live site.*		
 
 ## Troubleshooting
 | **Problem**  | **Fix**  |
