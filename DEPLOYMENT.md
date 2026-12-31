@@ -22,17 +22,20 @@ This guide shows you how to deploy a live website on Netlify with a GitHub repos
 ### Create a repository
 A repository is a folder that lives online and holds your site files.
 1. From your GitHub dashboard, tap **+** at the top right. 
-![Plus sign](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/e580b01352810f9c64f3b494d850d6025017c76f/plussign.jpg)  *Figure 1: Shows the + button on the GitHub dashboard.*  
+![Plus sign](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/e580b01352810f9c64f3b494d850d6025017c76f/plussign.jpg)  
+*Figure 1: Shows the + button on the GitHub dashboard.*  
 
 2. Tap **New repository**.
 3. Give it a name, such as my-portfolio.
 4. Choose your preferred visibility: **Public** or **Private**.
 5. Tap **Create repository**. 
-![Create New Repository](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/e580b01352810f9c64f3b494d850d6025017c76f/createrepo.jpg)  *Figure 2: Shows the Create a new repository screen.* 
+![Create New Repository](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/e580b01352810f9c64f3b494d850d6025017c76f/createrepo.jpg)  
+*Figure 2: Shows the Create a new repository screen.* 
 
 ### Upload your files to the new repository
 1. On your new repository page, tap the **+** sign to upload files. 
-![plussign-upload-files.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/plussign-upload-files.jpg)  *Figure 3: Shows the + menu for uploading files in a repository.*
+![plussign-upload-files.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/plussign-upload-files.jpg)  
+*Figure 3: Shows the + menu for uploading files in a repository.*
 
 2. Tap  **uploading an existing file**.
 3. Tap **choose your files** and select `index.html`. 
@@ -44,10 +47,12 @@ A repository is a folder that lives online and holds your site files.
 ### Connect your repository to Netlify
 1. Login to **Netlify**.
 2. Scroll up from your dashboard and tap **Import from Git** 
-![import-from-git-option.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/import-from-git-option.jpg)  *Figure 5: Shows 'Import from Git' tab.*
+![import-from-git-option.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/import-from-git-option.jpg)  
+*Figure 5: Shows 'Import from Git' tab.*
 
 3. Tap **Connect** to connect your repositories in your account or repositories in your entire project. 
-![connect-github-provider.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/connect-github-provider.jpg)  *Figure 6: Shows selector with GitHub and Entire Connect buttons.*
+![connect-github-provider.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/connect-github-provider.jpg)  
+*Figure 6: Shows selector with GitHub and Entire Connect buttons.*
 
  Note: GitHub would ask for your password to grant Netlify access to your repository.
 4. Pick your **my-portfolio** repository. Netlify will set up your repository.
@@ -55,16 +60,19 @@ A repository is a folder that lives online and holds your site files.
 
 ### Deploy your website
 1. From the repository page on Netlify, scroll up and tap **Start building** 
-![start-building-button.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/start-building-button.jpg)  *Figure 8: Sows the lower half of setup screen with Keys and secrets and Start building.*
+![start-building-button.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/start-building-button.jpg)  
+*Figure 8: Sows the lower half of setup screen with Keys and secrets and Start building.*
 
 2. Once it's done, you'll land on the website overview. Tap **Open it** to view the webpage.
 
 ### Change the website name
 1. Tap **Manage** at the top bar of the project page. 
-![manage-settings-menu.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/manage-settings-menu.jpg)  *Figure 9: Shows the manage drawer with Name and address and Who can see it.*
+![manage-settings-menu.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/manage-settings-menu.jpg)  
+*Figure 9: Shows the manage drawer with Name and address and Who can see it.*
 
 2. Scroll up and tap **Name and address**
-3. Input your preferred name and tap **Save**. ![change-app-name.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/change-app-name.jpg)  *Figure 10: Shows the Domains / App name input field with Save button.*
+3. Input your preferred name and tap **Save**. ![change-app-name.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/change-app-name.jpg)  
+*Figure 10: Shows the Domains / App name input field with Save button.*
 
 ### Change who can see the website
 1. Tap **Manage** at the top bar of the project page.
@@ -73,10 +81,12 @@ A repository is a folder that lives online and holds your site files.
 
 3. Tap **Edit visibility**
 4. Select **Public**  
-![select-public.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/select-public.jpg)  *Figure 12: Shows the visibility options screen with Public selected.*
+![select-public.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/select-public.jpg)  
+*Figure 12: Shows the visibility options screen with Public selected.*
 
 5. Tap **Save** 
-![save-visibility.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/save-visibility.jpg)  *Figure 13: Shows the Applies to options and Save button.*
+![save-visibility.jpg](https://raw.githubusercontent.com/ZainabSodiq/ZainabSodiq-Portfolio-/ZainabSodiq-patch-1/save-visibility.jpg)  
+*Figure 13: Shows the Applies to options and Save button.*
 
 ### Copy your website link
 1. Tap **Preview** at the top bar of the project page.
